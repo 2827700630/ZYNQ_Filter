@@ -1,0 +1,4 @@
+domain_path: D:\FPGAproject\ZYNQ_Filter\Vitis\platform\zynq_fsbl\zynq_fsbl_bsp
+app_src_dir: D:\FPGA\2025.1\Vitis\data\embeddedsw\lib\sw_apps\zynq_fsbl
+template: zynq_fsbl
+lang: c
