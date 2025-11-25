@@ -1,4 +1,0 @@
-domain_path: D:\FPGAproject\ZYNQ_Filter\Vitis\platform\export\platform\sw\standalone_ps7_cortexa9_0
-app_src_dir: D:\FPGA\2025.1\Vitis\data\embeddedsw\lib\sw_apps\hello_world
-template: hello_world
-lang: c
